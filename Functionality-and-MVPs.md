@@ -1,4 +1,4 @@
-# Functionality and MVP
+# Functionality and MVPs
 ### MVP 1: User / Artist Profiles
 * Users / Artists are able to create their own profile outlining demographic info, affinities, past productions and current NFT inventory
 * Profiles will allow for image upload (profile picture and NFT)
