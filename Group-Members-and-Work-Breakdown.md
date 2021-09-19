@@ -1,8 +1,8 @@
 ### Monday, Sept. 20
-* Chris - 
-* Omar - 
-* Ouss - 
-* Mike - 
+* Chris - Decide database structure, Build skeleton of User Profile Page
+* Omar - Decide database structure, Build skeleton of Splash Page
+* Ouss - Decide database structure, Build skeleton of Transaction Page & Login / Signup / Sign Out Pages
+* Mike - Decide database structure, Build skeleton of Individual NFT Page
 
 ### Tuesday, Sept. 21
 * Chris - 
