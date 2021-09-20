@@ -2,6 +2,7 @@
 ### Backend:
 * MongoDb: A global cloud database service for modern applications with a robust ecosystem of drivers, integration and tools to build 
                  faster and spend less time managing the DB.
+* NodeJS: A platform built on Chrome’s JavaScript runtime for easily building fast and scalable network applications.
 * Express: A modular web framework for Node.js, express simplifies development and make it easier to write secure, modular and fast 
                  applications.
 
