@@ -1,8 +1,8 @@
 ### Monday, Sept. 20
-* Chris - Decide database structure, User Auth backend, Design splash page and galleries
-* Omar - Decide database structure, User Auth backend, Design NFT page and Profile page
-* Ouss - Decide database structure, User Auth frontend, Design splash page and galleries
-* Mike - Decide database structure, User Auth frontend, Design NFT page and Profile page
+* Chris - Decide database structure, User Auth backend, User Auth backend
+* Omar - Decide database structure, User Auth backend, User Auth backend, login / logout page design
+* Ouss - Decide database structure, User Auth frontend, AWS image upload
+* Mike - Decide database structure, User Auth frontend, Artwork upload backend
 
 ### Tuesday, Sept. 21
 * Chris - CRUD for user profiles, style home Page
