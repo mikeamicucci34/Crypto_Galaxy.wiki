@@ -8,9 +8,9 @@
 
 ### Frontend:
 * React: JS library used for building reusable UI components.
-* Redux: A library used for manging and updating application state 
+* Redux: A library used for manging and updating application state.
 * Framer motion: React animation and gesture library.
 
 ### Technical Challenges
-* Organizing schema in MongoDB database
-* Incorporating AWS for image uploads and creation tools
+* Organizing schema in MongoDB database.
+* Incorporating AWS for image uploads and creation tools.
