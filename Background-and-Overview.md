@@ -1,4 +1,6 @@
 # Background and Overview
 Crypto Galaxy is an NFT commerce platform with built in social networking capabilities. Our goal is provide an NFT platform where artists can interact with their following and spark interest in their upcoming work. 
 
-Crypto Galaxy tackles a few main challenges within the NFT industry for upcoming artists, one being the difficulty upcoming artists encounter when trying to reach new audiences. Crypto Galaxy creates an engaging and inclusive social network site where the focus is artist/user interaction. Artists can display upcoming art releases and receive user reactions.  
+Crypto Galaxy tackles a few main challenges within the NFT industry for upcoming artists, one being the difficulty upcoming artists encounter when trying to reach new audiences. Crypto Galaxy creates an engaging and inclusive social network site where the focus is artist/user interaction. Artists can display upcoming art releases and receive user reactions. All users have full access to the website and can participate socially without a linked crypto wallet. The aim for this is to increase interaction and introduce potential buyers without previous NFT purchases to NFT artists. 
+
+Crypto Galaxy is designed to be a social website that amplifies upcoming artists work based off positive feedback from users. Posted art will have an upcoming "Drop Date" when the art will officially be released to the public. 
