@@ -6,8 +6,12 @@
 
 ### MVP 2: Artist Postings
 * Artists have the ability to upload and delete NFTs.
-* Artists have the ability to structure galleries with desired NFTs
 
 ### MVP 3: Comments & Likes
 * Users / Artists have the ability to comment on NFTs and other User / Artist collections
+
+### MVP 4: Comments & Likes
 * Users / Artists have the ability to like NFTs
+
+### BONUS MVP 5: Gallery
+* Artists have the ability to create their own galleries (compilation of NFTs)
