@@ -1,20 +1,20 @@
 ### Monday, Sept. 20
-* Chris - Decide database structure, Build skeleton of User Profile Page
-* Omar - Decide database structure, Build skeleton of Splash Page
-* Ouss - Decide database structure, Build skeleton of Transaction Page & Login / Signup / Sign Out Pages
-* Mike - Decide database structure, Build skeleton of Individual NFT Page
+* Chris - Decide database structure, User Auth backend, Design splash page and galleries
+* Omar - Decide database structure, User Auth backend, Design NFT page and Profile page
+* Ouss - Decide database structure, User Auth frontend, Design splash page and galleries
+* Mike - Decide database structure, User Auth frontend, Design NFT page and Profile page
 
 ### Tuesday, Sept. 21
-* Chris - 
-* Omar - 
-* Ouss - 
-* Mike - 
+* Chris - CRUD for user profiles, style home Page
+* Omar - Image uploading, style home Page
+* Ouss - Image uploading, style Profile Page & Gallery
+* Mike - CRUD for user profiles, style Profile Page & Gallery
 
 ### Wednesday, Sept. 22
-* Chris - 
-* Omar - 
-* Ouss - 
-* Mike - 
+* Chris - CRUD for comments
+* Omar - CRUD for likes
+* Ouss - CRUD for comments
+* Mike - CRUD for likes
 
 ### Thursday, Sept. 23
 * Chris - Complete Production README.md, Refine CSS, Debugging
