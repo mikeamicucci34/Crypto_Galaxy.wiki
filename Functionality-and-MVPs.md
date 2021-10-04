@@ -12,6 +12,3 @@
 
 ### MVP 4: Likes
 * Users / Artists have the ability to like NFTs
-
-### BONUS MVP 5: Gallery
-* Artists have the ability to create their own galleries (compilation of NFTs)
